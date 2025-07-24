@@ -1,11 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Instagram</title>
-    <link rel="stylesheet" href="/style.css">
-</head>
+<%- include("include/head.ejs");%>
 <body>
     <H1>this page belongs to @<%= data.name %></H1>
     <button>follow</button>
@@ -20,5 +13,7 @@
         <img src="<%= post.image%>" alt="some post">
         <p>Likes: <%=post.likes %> &nbsp; &nbsp;   &nbsp;  &nbsp;Comments: <%=post.comments %></p>
         <% } %>
+        <%- include("include/footor.ejs") %>
+        <script src="/app.js"></script>
 </body>
 </html>
