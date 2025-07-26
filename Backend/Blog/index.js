@@ -1,7 +1,7 @@
 import dotenv from 'dotenv' // import the dotenv
 import express from 'express' // import the  express
 const app = express()
-dotenv.config({ path: '.env' }) // load the env file on the process
+dotenv.config({ path: '.env' }) // load the env content on the process.env file 
 const PORT = process.env.PORT || 8080
 // middel ware
 app.use(express.json())
