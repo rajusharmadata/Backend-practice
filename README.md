@@ -32,3 +32,17 @@ Each folder is a standalone exercise. Open a folder, install its dependencies if
 - LinkedIn: [linkedin.com/in/rajukumarlinkd](https://www.linkedin.com/in/rajukumarlinkd)
 - Portfolio: [devraju.netlify.app](https://devraju.netlify.app)
 - GitHub: [@rajusharmadata](https://github.com/rajusharmadata)
+
+## Notes
+
+- This is a practice/learning repository, not a deployed product. Each
+  folder is a standalone exercise: `cd` into it, `npm install`, copy its
+  `.env.example` to `.env` where present, and run its entry file
+  (usually `node index.js`).
+- `EJS/`, `Express/` and `Todo/` are git submodule entries (gitlinks)
+  without a `.gitmodules` file, so they clone as empty folders. The
+  original submodule URLs are not recorded in this repo.
+- Folders: `Authentication/` (JWT auth practice), `Blog/` and
+  `BlogBackend/` (blog APIs), `BackendandFrontend/` (Express API + Vite
+  React frontend), `instagramdir/` and `practice/` (EJS practice),
+  `Day(01)/`, `Day1/`, `day(02)/` (day-wise Node exercises).
